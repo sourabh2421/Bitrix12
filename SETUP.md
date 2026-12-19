@@ -16,7 +16,7 @@
 
 3. **Set up MongoDB:**
    - Go to [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
-   - Sign in with: `dec99343@gmail.com`
+   - Sign in with: `your_email@example.com`
    - Create a new cluster (Free tier M0 is fine)
    - Go to "Network Access" → Add IP Address → Allow access from anywhere (0.0.0.0/0)
    - Go to "Database Access" → Create a database user (remember the password!)
@@ -27,7 +27,7 @@
    ```env
    PORT=5000
    MONGODB_URI=mongodb+srv://your_username:your_password@cluster0.xxxxx.mongodb.net/bitrix12?retryWrites=true&w=majority
-   JWT_SECRET=your_random_secret_key_here
+   JWT_SECRET=your_jwt_secret_here
    ```
    Replace:
    - `your_username` with your MongoDB username
