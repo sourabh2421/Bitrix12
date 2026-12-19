@@ -11,7 +11,7 @@ npm install
 
 ### 2. Set Up MongoDB
 
-1. Go to [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) and sign in with your account (dec99343@gmail.com)
+1. Go to [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) and sign in with your account (your_email@example.com)
 2. Create a new cluster (free tier is fine)
 3. Click "Connect" → "Connect your application"
 4. Copy the connection string (it will look like: `mongodb+srv://username:password@cluster.mongodb.net/dbname?retryWrites=true&w=majority`)
@@ -25,14 +25,14 @@ Create a `.env` file in the `server` folder:
 ```bash
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string_here
-JWT_SECRET=your_secret_key_here_any_random_string
+JWT_SECRET=your_jwt_secret_here
 ```
 
 Example:
 ```
 PORT=5000
-MONGODB_URI=mongodb+srv://dec99343:yourpassword@cluster0.xxxxx.mongodb.net/bitrix12?retryWrites=true&w=majority
-JWT_SECRET=my_super_secret_jwt_key_12345
+MONGODB_URI=mongodb+srv://your_username:your_password@cluster0.xxxxx.mongodb.net/bitrix12?retryWrites=true&w=majority
+JWT_SECRET=your_jwt_secret_here
 ```
 
 ### 4. Start the Server
